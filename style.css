@@ -1,0 +1,220 @@
+/* =========================================
+   Global Styles & Typography
+   ========================================= */
+body {
+  background-color: #f8faf8;
+  color: #003300;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: #007a33;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #003300;
+  text-decoration: none;
+}
+
+/* =========================================
+   Navigation Bar (Fixed & Polished)
+   ========================================= */
+.navbar-custom {
+  background-color: #b2e0d4;
+  padding: 12px 0;
+  box-shadow: 0 4px 12px rgba(0, 51, 0, 0.08);
+  position: sticky; /* Keeps the navbar at the top when scrolling */
+  top: 0;
+  z-index: 1000;
+}
+
+/* Forces perfect left/right alignment and vertical centering */
+.navbar-custom .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px; /* Adds breathing room on very small mobile screens */
+}
+
+.brand {
+  color: #003300;
+  font-size: 1.5rem;
+  font-weight: 800;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+}
+
+/* =========================================
+   Buttons (Modernized)
+   ========================================= */
+.btn-primary {
+  background-color: #007a33;
+  border-color: #007a33;
+  color: #f8faf8;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 8px;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: #003300;
+  border-color: #003300;
+  color: #f8faf8;
+  box-shadow: 0 4px 12px rgba(0, 122, 51, 0.3);
+  transform: translateY(-1px);
+}
+
+.btn-outline-primary {
+  color: #007a33;
+  border: 2px solid #007a33;
+  background-color: transparent;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 8px 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+  background-color: #007a33;
+  color: #f8faf8;
+  border-color: #007a33;
+}
+
+.btn-outline-danger {
+  border: 2px solid #003300;
+  color: #003300;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.btn-outline-danger:hover {
+  background-color: #003300;
+  color: #f8faf8;
+  border-color: #003300;
+}
+
+/* =========================================
+   Authentication Cards (Perfected)
+   ========================================= */
+.auth-card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 400px; /* Slimmer, more focused width */
+  margin: 60px auto;
+  padding: 40px 30px;
+  border-radius: 16px; /* Smoother, modern curves */
+  border: none;
+  box-shadow: 0 10px 40px rgba(0, 51, 0, 0.08); /* Soft, elegant shadow */
+  border-top: 6px solid #007a33; /* Distinctive accent line */
+}
+
+.auth-title {
+  color: #003300;
+  font-weight: 800;
+  font-size: 1.75rem;
+  text-align: center;
+  margin-bottom: 30px;
+  letter-spacing: -0.5px;
+}
+
+/* Form Inputs */
+.form-control {
+  background-color: #f8faf8;
+  border: 2px solid #b2e0d4; /* Thicker, defined borders */
+  color: #003300;
+  padding: 14px 16px; /* Taller inputs for a premium feel */
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.form-control::placeholder {
+  color: #007a33;
+  opacity: 0.6;
+}
+
+.form-control:focus {
+  background-color: #ffffff;
+  border-color: #007a33;
+  color: #003300;
+  box-shadow: 0 0 0 4px rgba(0, 122, 51, 0.15); /* Modern, soft focus ring */
+  outline: none;
+}
+
+/* Input groups (Icons) */
+.input-group-text {
+  background-color: #b2e0d4;
+  border: 2px solid #b2e0d4;
+  color: #007a33;
+  border-radius: 8px 0 0 8px;
+}
+
+.input-group .form-control {
+  border-left: none;
+}
+
+/* =========================================
+   Data Tables (Manage Passwords)
+   ========================================= */
+.table {
+  border-color: #b2e0d4;
+  color: #003300;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 51, 0, 0.06);
+  margin-bottom: 0;
+}
+
+.table thead th {
+  background-color: #007a33;
+  color: #f8faf8;
+  border: none;
+  font-weight: 600;
+  padding: 16px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.table tbody td {
+  border-color: #b2e0d4;
+  vertical-align: middle;
+  padding: 16px;
+  font-weight: 500;
+}
+
+.table-hover tbody tr:hover td {
+  background-color: #f8faf8;
+  color: #003300;
+}
+
+/* =========================================
+   Footer
+   ========================================= */
+.footer {
+  background-color: #b2e0d4;
+  color: #003300;
+  text-align: center;
+  padding: 24px;
+  margin-top: auto;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
